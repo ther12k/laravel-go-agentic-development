@@ -2,7 +2,7 @@
 
 Read this package as a design and proposed skill, not a validated release. Our existing Laravel Rust work established a canonical standalone repository with a pinned generated copy in Agentic Development Kit. Build the equivalent for official Laravel Go, not Goravel.
 
-Proposed standalone: `ther12k/laravel-go-agentic-development`; skill `laravel-go-stack`. No GitHub repository existed at that path when checked on 2026-12-03, so creation is still unauthorized. Preserve Elysia as default, existing Rust as separate opt-in, and ordinary PHP adoption as PHP. No implicit port. Follow the supplied [skill](../skills/laravel-go-stack/SKILL.md), [source research](../design/sources.md), [validation contract](../design/11-package-validation-and-governance.md), [roadmap](../design/12-implementation-roadmap.md) and [distribution contract](../design/07-marketplace-integration.md).
+Standalone: `ther12k/laravel-go-agentic-development`; skill `laravel-go-stack`. No GitHub repository existed at that path when checked on 2026-12-03; it was created on 2026-12-04 by explicit owner instruction covering creation and the initial push only. Preserve Elysia as default, existing Rust as separate opt-in, and ordinary PHP adoption as PHP. No implicit port. Follow the supplied [skill](../skills/laravel-go-stack/SKILL.md), [source research](../design/sources.md), [validation contract](../design/11-package-validation-and-governance.md), [roadmap](../design/12-implementation-roadmap.md) and [distribution contract](../design/07-marketplace-integration.md).
 
 ## First response: inspect and propose only
 

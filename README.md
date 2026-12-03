@@ -2,7 +2,7 @@
 
 **Research snapshot:** 2026-12-03 · **Pinned artefacts:** skeleton [`37f2331`](https://github.com/laravel/go/tree/37f23314e35af2cbd8ee928cb2bb922aaa2207ce) (`go.laravel.com` `v0.1.1`), framework docs tag [`v0.1.1`](https://github.com/laravel/go-framework/tree/v0.1.1) · **Status:** experimental design and Markdown skill, not runtime-validated.
 
-This repository is the proposed standalone source for the `laravel-go-stack` skill: official Laravel Go initialization, adoption of existing Laravel Go applications, and explicitly authorized PHP Laravel-to-Go migration assessment. It targets the official Laravel for Go framework (`go.laravel.com`), not Goravel. It is not an application starter, a converter, or a published marketplace release.
+This repository is the standalone source for the `laravel-go-stack` skill: official Laravel Go initialization, adoption of existing Laravel Go applications, and explicitly authorized PHP Laravel-to-Go migration assessment. It targets the official Laravel for Go framework (`go.laravel.com`), not Goravel. It is not an application starter, a converter, or a published marketplace release.
 
 ## Choose your mode
 

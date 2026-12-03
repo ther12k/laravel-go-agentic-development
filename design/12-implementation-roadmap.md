@@ -1,6 +1,6 @@
 # Implementation roadmap — bounded handoff
 
-This is an initial backlog proposal, not authorized remote work. Existing Kit and Rust implementation are context, not a reason to redo them. Read actual current repository and open issues before creating duplicates. Proposed standalone name `ther12k/laravel-go-agentic-development`; verify availability and ownership.
+This is an initial backlog proposal, not authorized remote work. Existing Kit and Rust implementation are context, not a reason to redo them. Read actual current repository and open issues before creating duplicates. Standalone repository `ther12k/laravel-go-agentic-development`, created 2026-12-04 on owner instruction; availability and ownership were verified at creation.
 
 | ID | Type / priority / risk | Scope and acceptance | Depends on |
 |---|---|---|---|

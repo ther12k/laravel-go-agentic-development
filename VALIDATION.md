@@ -40,9 +40,9 @@ These were defects in the reviewed archive, fixed here and recorded so they are 
 - No Laravel CLI installation, `laravel new`, `laravel dev` or application scaffold.
 - No Docker build, Compose run, database service, migration, seed, cutover or data movement.
 - No ZCode installation or invocation of the skill; the bundled skill has never been loaded by an agent in this work.
-- No GitHub Actions run: the workflow is committed but has not executed, because no remote repository exists at the proposed path.
+- No GitHub Actions run had executed when this record was written. The workflow is committed and first runs on the initial push to the canonical remote.
 - No framework compatibility conclusion. Mermaid diagrams were parsed for syntax only, never rendered.
 
 ## Open owner decisions
 
-Publish the repository, enable labels and branch protection, pin a Kit import, install and smoke-test the bundled skill, and select any pilot application. Each is a separate authorization. The design and this validation record do not grant them.
+Enable labels and branch protection, pin a Kit import, install and smoke-test the bundled skill, and select any pilot application. Each is a separate authorization. The design and this validation record do not grant them. The repository itself was created and published on 2026-12-04 by explicit owner instruction; that instruction covered only creation and the initial push.

@@ -2,7 +2,7 @@
 
 ## Ownership model
 
-Proposed canonical repository: `https://github.com/ther12k/laravel-go-agentic-development.git` (no GitHub repository existed at this path when checked 2026-12-03; creation and ownership are not authorized by this design). Canonical skill: `skills/laravel-go-stack/`. The general Kit consumes a generated, byte-identical copy. Retain the existing Rust canonical repo, pin and profile unchanged. Elysia remains default. Do not create overlapping lifecycle skills or another fixed starter.
+Canonical repository: `https://github.com/ther12k/laravel-go-agentic-development.git`. It did not exist when checked on 2026-12-03 and was created on 2026-12-04 by explicit owner instruction, which covered creation and the initial push only; this design grants no further remote action. Canonical skill: `skills/laravel-go-stack/`. The general Kit consumes a generated, byte-identical copy. Retain the existing Rust canonical repo, pin and profile unchanged. Elysia remains default. Do not create overlapping lifecycle skills or another fixed starter.
 
 ```mermaid
 flowchart TD
