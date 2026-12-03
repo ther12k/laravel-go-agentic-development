@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a documentation, skill, or validation defect.
+title: "fix: "
+labels: [type:bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include credentials, private data, or sensitive vulnerability details. See SECURITY.md.
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Affected mode
+      options:
+        - Fresh Laravel Go initialization
+        - Existing Laravel Go adoption
+        - Explicit PHP Laravel to Go migration
+        - Shared or not specific to a mode
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Expected and actual behavior
+      description: Include the source revision, affected file or skill, the pinned framework version or tag you compared against, and minimal sanitized steps. State which checks were actually run.
+    validations:
+      required: true

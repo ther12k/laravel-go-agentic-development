@@ -1,0 +1,7 @@
+# Prompt — one supervised practical Laravel Go pilot (later gate)
+
+Use `initialize-project` and `laravel-go-stack` for one small approved actual product in an independent workspace. Define owner-selected scope, e.g. equipment register with login, roles, CRUD, and one transaction invariant. This is not a fixed scaffold or authorization to use Amana, existing PHP data or production services.
+
+Verify installed skill from unrelated directory, native Go skills and exact module-matched documentation. Confirm beta risk, DB product/version, Go/Node toolchain, Docker capacity, CI permissions, requirement IDs, PRD, ERD/sequence/deployment design. Stop at required approval gates. After explicit implementation approval, build the smallest real vertical slice using native conventions and guarded test environment. Run actual static/unit/integration/concurrency checks as applicable, normal migration fresh/rerun, real Inertia browser flow and release image startup/assets/storage/migration CLI. Use deterministic verification entrypoints and exact revision evidence. Keep resource cleanup and dependency/advisory checks truthful. No invented metrics or skip to obtain green. Stop on blockers, preserve durable checkpoint. Do not expand into full framework comparison or PHP migration.
+
+Handoff development/merge/release readiness separately, remaining backlog, actual test evidence and exact next task. Close the pilot at approved boundary. Remote pushes, settings, merge and deployment need distinct authorization.
