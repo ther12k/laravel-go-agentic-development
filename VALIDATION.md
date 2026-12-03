@@ -13,6 +13,25 @@ Environment: Linux, Node `v22.14.0`, npm `11.4.1`, from a local working tree on 
 
 The `check:docs` script runs `node --test tests/docs-package.test.mjs` followed by `node scripts/check-docs.mjs`. The test file passes 20 cases, including frontmatter rejection, missing required resources, package link escapes, broken anchors, unclosed fences, invalid Mermaid, redacted credential reporting, symlink and hard-link refusal, and refusal of a symlinked ancestor above the package.
 
+## Hosted run, 2026-12-03T22:33Z
+
+The first run of the committed workflow, triggered by the initial push to the canonical remote.
+
+| Field | Observed value |
+|---|---|
+| Workflow | `Docs package validation` (`.github/workflows/docs-package.yml`) |
+| Run / job | `47218666873` / `144654778473` |
+| Event / branch / attempt | `push` / `main` / `1` |
+| Head commit | `bf535094fdacd3478a36acf544e47a9e5195c6e3` |
+| Conclusion | `success`; every step `success` |
+| Runtime | job 15 s, run 18 s (22:33:49Z to 22:34:07Z) |
+| Toolchain in the run | Node `v22.23.5` from the runner cache; `npm ci --ignore-scripts` added 192 packages |
+| Check output | `# pass 20`, `# fail 0`; `Docs package validated: 48 Markdown files, 15 Mermaid diagrams` |
+
+Run URL: <https://github.com/ther12k/laravel-go-agentic-development/actions/runs/47218666873>.
+
+This is static package evidence at exactly that commit. It does not show that the skill is installed or invoked, that a Go application builds, or that any migration works. No branch protection, required check or label configuration exists; the run succeeded on `main` but nothing requires it to. The commit that adds this section triggers its own run, which is deliberately not recorded here, because a record cannot contain the result of the run that publishes it.
+
 ## Upstream facts re-verified during this work
 
 Read through the GitHub API against the exact revisions, not from memory:
@@ -40,7 +59,7 @@ These were defects in the reviewed archive, fixed here and recorded so they are 
 - No Laravel CLI installation, `laravel new`, `laravel dev` or application scaffold.
 - No Docker build, Compose run, database service, migration, seed, cutover or data movement.
 - No ZCode installation or invocation of the skill; the bundled skill has never been loaded by an agent in this work.
-- No GitHub Actions run had executed when this record was written. The workflow is committed and first runs on the initial push to the canonical remote.
+- No pull-request-triggered run, and no verification of required checks or branch protection; only the single `push` run recorded above has executed.
 - No framework compatibility conclusion. Mermaid diagrams were parsed for syntax only, never rendered.
 
 ## Open owner decisions
